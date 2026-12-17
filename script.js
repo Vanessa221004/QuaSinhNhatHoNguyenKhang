@@ -16,7 +16,7 @@ function showChapterRoute() {
     if (!chapterIndex.hidden) listScroll = scrollY;
     const number = Number(match[1]);
     lastChapter = number;
-    $('#reader-number').textContent = `Chương ${number}`;
+    $('#reader-number').textContent = chapter.dataset.label || `Chương ${number}`;
     $('#reader-title').textContent = chapter.dataset.title;
     $('#reader-body').replaceChildren(chapter.content.cloneNode(true));
     for (const [selector, target] of [['#previous-chapter', number - 1], ['#next-chapter', number + 1]]) {
