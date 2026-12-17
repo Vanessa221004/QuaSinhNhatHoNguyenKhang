@@ -1,3 +1,8 @@
+/* VOICE: dịu, nghịch, như một món quà tự tay vẽ
+   IDEA: một cuốn sổ vẽ bút sáp — trái tim bị cuộn chỉ rối, hộp quà vẽ tay
+   PICTURE: trái tim cam quấn chỉ tím ở hero; hộp quà bút sáp mở được
+   COLOUR+TYPE: tím #472549, cam #F08208, lavender #B49CDB, cỏ #B9A00F; Pangolin + Mali
+   LAYOUT: hero full màn hình → hộp quà → thiệp → truyện (mở sau 3 lần xác nhận) */
 :root{--violet:#472549;--violet2:#5c3462;--orange:#F08208;--lav:#B49CDB;--lav2:#d9cdef;--grass:#B9A00F;--paper:#fbf4ea;--ink:#2a1530;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
